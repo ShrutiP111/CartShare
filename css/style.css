@@ -1,0 +1,1225 @@
+/* =========================================
+   CARTSHARE - COMPLETE STYLE
+   Works for index.html + room.html
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+}
+
+
+/* =========================================
+   LOGIN PAGE
+   ========================================= */
+
+.login-body {
+    min-height: 100vh;
+    width: 100%;
+
+    background:
+            radial-gradient(
+                    circle at top left,
+                    rgba(99, 102, 241, 0.35),
+                    transparent 35%
+            ),
+            linear-gradient(
+                    135deg,
+                    #111936,
+                    #1d2a63
+            );
+
+    overflow-x: hidden;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 1.15fr 0.85fr;
+}
+
+
+/* LEFT LOGIN SECTION */
+
+.login-intro {
+    position: relative;
+
+    padding: 55px 8%;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+
+    color: white;
+
+    background: linear-gradient(
+            135deg,
+            #6366f1,
+            #8b5cf6
+    );
+
+    box-shadow:
+            0 10px 25px rgba(99, 102, 241, 0.35);
+}
+
+.intro-content {
+    max-width: 620px;
+}
+
+.badge-text {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 50px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #c7d2fe;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    margin-bottom: 22px;
+}
+
+.intro-content h1 {
+    font-size: clamp(42px, 5vw, 68px);
+
+    line-height: 1.05;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    margin-bottom: 25px;
+}
+
+.intro-content h1 span {
+    color: #a5b4fc;
+}
+
+.intro-content > p {
+    max-width: 540px;
+
+    color: #cbd5e1;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+}
+
+
+/* LOGIN FEATURES */
+
+.feature-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.feature {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.feature-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #c7d2fe;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.feature h6 {
+    margin-bottom: 4px;
+
+    font-size: 15px;
+}
+
+.feature small {
+    color: #94a3b8;
+
+    font-size: 12px;
+}
+
+.intro-footer {
+    color: #71809b;
+
+    font-size: 12px;
+}
+
+
+/* RIGHT LOGIN SECTION */
+
+.login-section {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px;
+
+    background: #f8fafc;
+}
+
+.login-card {
+    width: 100%;
+
+    max-width: 430px;
+
+    padding: 45px;
+
+    background: white;
+
+    border-radius: 24px;
+
+    box-shadow:
+            0 25px 70px rgba(15, 23, 42, 0.12);
+}
+
+
+/* MOBILE LOGO */
+
+.mobile-logo {
+    display: none;
+}
+
+
+/* LOGIN HEADING */
+
+.login-heading span {
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #6366f1;
+}
+
+.login-heading h2 {
+    margin-top: 8px;
+
+    margin-bottom: 10px;
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    color: #172033;
+}
+
+.login-heading p {
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* LOGIN INPUT */
+
+.input-group-custom {
+    margin-bottom: 20px;
+}
+
+.input-group-custom label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #334155;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper i {
+    position: absolute;
+
+    left: 16px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94a3b8;
+
+    font-size: 18px;
+}
+
+.input-wrapper input {
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 16px 0 46px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: #172033;
+
+    background: #f8fafc;
+
+    transition: 0.2s ease;
+}
+
+.input-wrapper input:focus {
+    border-color: #6366f1;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 4px rgba(99, 102, 241, 0.10);
+}
+
+.input-wrapper input::placeholder {
+    color: #a0aec0;
+}
+
+
+/* LOGIN BUTTON */
+
+.continue-btn {
+    width: 100%;
+
+    height: 52px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    color: white;
+
+    background: linear-gradient(
+            135deg,
+            #6366f1,
+            #4f46e5
+    );
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+    box-shadow:
+            0 10px 20px rgba(79, 70, 229, 0.22);
+}
+
+.continue-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 15px 25px rgba(79, 70, 229, 0.28);
+}
+
+
+/* LOGIN NOTE */
+
+.login-note {
+    margin-top: 22px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #eef2f7;
+
+    text-align: center;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+.login-note i {
+    color: #22c55e;
+
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   ROOM PAGE
+   ========================================= */
+
+.room-body {
+    min-height: 100vh;
+
+    background: #f6f8fc;
+
+    color: #172033;
+}
+
+
+/* ROOM NAVBAR */
+
+.room-navbar {
+    height: 72px;
+
+    background: white;
+
+    border-bottom: 1px solid #e8edf5;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.room-navbar .container {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.room-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    font-size: 21px;
+
+    font-weight: 800;
+}
+
+.room-brand-icon {
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: white;
+
+    background: linear-gradient(
+            135deg,
+            #6366f1,
+            #4f46e5
+    );
+}
+
+.user-area {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.user-avatar {
+    width: 36px;
+
+    height: 36px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #4f46e5;
+
+    background: #eef2ff;
+}
+
+
+/* ROOM CONTAINER */
+
+.room-container {
+    padding-top: 35px;
+
+    padding-bottom: 40px;
+}
+
+
+/* ROOM HERO */
+
+.room-hero {
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 20px;
+
+    background: white;
+
+    border: 1px solid #e9edf5;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.room-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 7px 12px;
+
+    border-radius: 50px;
+
+    color: #16a34a;
+
+    background: #f0fdf4;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+.room-badge i {
+    font-size: 6px;
+}
+
+.room-hero h1 {
+    margin-top: 14px;
+
+    margin-bottom: 7px;
+
+    font-size: 31px;
+
+    font-weight: 800;
+}
+
+.room-hero p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* ROOM CODE */
+
+.room-code-box {
+    min-width: 220px;
+
+    padding: 18px 20px;
+
+    border-radius: 15px;
+
+    background: #f8f9ff;
+
+    border: 1px solid #e5e7ff;
+}
+
+.room-code-box small {
+    color: #6366f1;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.room-code-row {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-top: 7px;
+}
+
+.room-code-row strong {
+    color: #1e1b4b;
+
+    font-size: 20px;
+
+    letter-spacing: 2px;
+}
+
+.copy-btn {
+    width: 35px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    color: #4f46e5;
+
+    background: #e0e7ff;
+
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    background: #c7d2fe;
+}
+
+
+/* =========================================
+   MODERN CARDS
+   ========================================= */
+
+.modern-card {
+    background: white;
+
+    border: 1px solid #e9edf5;
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+            0 5px 20px rgba(15, 23, 42, 0.035);
+}
+
+.card-heading,
+.side-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 23px;
+}
+
+.card-heading h5,
+.side-heading h5 {
+    margin: 0;
+
+    font-size: 16px;
+
+    font-weight: 800;
+}
+
+.card-heading p,
+.side-heading p {
+    margin: 4px 0 0;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+.heading-icon {
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+.heading-icon.purple {
+    color: #6366f1;
+
+    background: #eef2ff;
+}
+
+.heading-icon.blue {
+    color: #2563eb;
+
+    background: #eff6ff;
+}
+
+.heading-icon.green {
+    color: #16a34a;
+
+    background: #f0fdf4;
+}
+
+.heading-icon.orange {
+    color: #ea580c;
+
+    background: #fff7ed;
+}
+
+
+/* =========================================
+   ADD ITEM FORM
+   ========================================= */
+
+.add-item-card label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    color: #475569;
+}
+
+.input-modern {
+    position: relative;
+}
+
+.input-modern i {
+    position: absolute;
+
+    left: 13px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94a3b8;
+}
+
+.input-modern input {
+    width: 100%;
+
+    height: 45px;
+
+    padding: 0 12px 0 38px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #f8fafc;
+
+    font-size: 13px;
+}
+
+.input-modern input:focus {
+    border-color: #6366f1;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 3px rgba(99, 102, 241, 0.08);
+}
+
+.add-btn {
+    width: 100%;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    color: white;
+
+    background: linear-gradient(
+            135deg,
+            #6366f1,
+            #4f46e5
+    );
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.add-btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   SHARED CART
+   ========================================= */
+
+.cart-card {
+    min-height: 250px;
+}
+
+.cart-item {
+    padding: 18px 5px !important;
+
+    border-bottom: 1px solid #eef2f7 !important;
+}
+
+.item-info h6 {
+    color: #172033;
+
+    font-weight: 700;
+}
+
+.item-info small {
+    font-size: 11px;
+}
+
+.item-info div {
+    color: #6366f1 !important;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   TOTAL CARD
+   ========================================= */
+
+.total-modern-card {
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 18px;
+
+    color: white;
+
+    background:
+            radial-gradient(
+                    circle at top right,
+                    rgba(255,255,255,0.16),
+                    transparent 35%
+            ),
+            linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #3730a3
+            );
+
+    box-shadow:
+            0 15px 35px rgba(79, 70, 229, 0.20);
+}
+
+.total-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #c7d2fe;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.total-modern-card h1 {
+    margin: 15px 0 5px;
+
+    font-size: 40px;
+
+    font-weight: 800;
+}
+
+.total-modern-card p {
+    margin-bottom: 22px;
+
+    color: #c7d2fe;
+
+    font-size: 11px;
+}
+
+.receipt-btn {
+    width: 100%;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    color: #3730a3;
+
+    background: white;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.receipt-btn:hover {
+    background: #f8fafc;
+}
+
+
+/* =========================================
+   PARTICIPANTS
+   ========================================= */
+
+.participants-list {
+    padding: 0;
+
+    margin: 0;
+
+    list-style: none;
+}
+
+#participants .list-group-item {
+    padding: 12px 5px;
+
+    border: none;
+
+    border-bottom: 1px solid #f1f5f9;
+
+    font-size: 13px;
+}
+
+#participants .list-group-item:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   ACTIVITY LOG
+   ========================================= */
+
+.activity-log {
+    max-height: 230px;
+
+    overflow-y: auto;
+}
+
+.activity {
+    position: relative;
+
+    padding: 12px 5px 12px 20px;
+
+    border-bottom: 1px solid #f1f5f9;
+
+    color: #475569;
+
+    font-size: 12px;
+}
+
+.activity::before {
+    content: "";
+
+    position: absolute;
+
+    left: 3px;
+
+    top: 18px;
+
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #6366f1;
+}
+
+.activity small {
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   LEAVE BUTTON
+   ========================================= */
+
+.leave-section {
+    text-align: center;
+
+    padding-top: 5px;
+}
+
+.leave-btn {
+    border: none;
+
+    background: transparent;
+
+    color: #ef4444;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.leave-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   RESPONSIVE LOGIN
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .login-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .login-intro {
+        display: none;
+    }
+
+    .login-section {
+        min-height: 100vh;
+
+        padding: 25px;
+    }
+
+    .mobile-logo {
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 10px;
+
+        margin-bottom: 35px;
+    }
+
+    .mobile-logo .brand-icon {
+        width: 42px;
+
+        height: 42px;
+
+        font-size: 20px;
+    }
+
+    .mobile-logo h2 {
+        margin: 0;
+
+        font-size: 23px;
+
+        font-weight: 800;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE ROOM
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .room-container {
+        padding-top: 20px;
+    }
+
+    .room-hero {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 22px;
+    }
+
+    .room-code-box {
+        width: 100%;
+    }
+
+    .user-area span {
+        display: none;
+    }
+
+    .room-hero h1 {
+        font-size: 26px;
+    }
+
+    .modern-card {
+        padding: 20px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .login-section {
+        padding: 18px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+
+        border-radius: 20px;
+    }
+
+    .login-heading h2 {
+        font-size: 26px;
+    }
+
+    .room-navbar {
+        height: 65px;
+    }
+
+    .room-brand {
+        font-size: 18px;
+    }
+
+    .room-brand-icon {
+        width: 37px;
+
+        height: 37px;
+    }
+
+    .room-hero {
+        border-radius: 16px;
+    }
+
+    .total-modern-card {
+        padding: 22px;
+    }
+
+    .total-modern-card h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* =========================================
+   PRINT
+   ========================================= */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .btn,
+    .navbar,
+    .room-navbar,
+    .leave-section {
+        display: none !important;
+    }
+}
